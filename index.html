@@ -1,6 +1,14 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Boombox Spatial DSP Pack — 12 vintage spatial presets for REAPER, JamesDSP & IR</title>
 <meta name="description" content="12 boombox-inspired spatial DSP presets: Point Echo, AZ8440 JamesDSP, FR911 +2.5, Ambiophonics, UpStereo. JSON, .eel, REAPER JSFX, Equalizer APO, 6 synthetic IRs. Free sample + free interactive demo.">
+<link rel="canonical" href="https://gazmog33.github.io/boombox-spatial-dsp-pack/">
+<meta property="og:type" content="product"><meta property="og:title" content="Boombox Spatial DSP Pack — $19">
+<meta property="og:description" content="12 vintage spatial presets for REAPER, JamesDSP, Equalizer APO + 6 synthetic IRs. Free sample and free browser demo first. Modelled presets, honestly labelled.">
+<meta property="og:url" content="https://gazmog33.github.io/boombox-spatial-dsp-pack/">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Boombox Spatial DSP Pack — $19">
+<meta name="twitter:description" content="Point Echo, AZ8440 widening, FR911 +2.5, Ambiophonics, UpStereo. 12 presets, 4 formats, free sample.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23050914'/%3E%3Ccircle cx='30' cy='58' r='16' fill='none' stroke='%2338d6ff' stroke-width='7'/%3E%3Ccircle cx='70' cy='58' r='16' fill='none' stroke='%2338d6ff' stroke-width='7'/%3E%3Cpath d='M22 34h56' stroke='%230aa7ff' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Boombox Spatial DSP Pack","description":"12 boombox-inspired spatial DSP presets in JSON, JamesDSP .eel, REAPER JSFX and Equalizer APO formats, plus 6 synthetic stereo impulse responses. Modelled presets, honestly labelled; free sample and free browser demo.","url":"https://gazmog33.github.io/boombox-spatial-dsp-pack/","category":"Audio presets"}</script>
 <style>body{margin:0;font-family:system-ui;background:#050914;color:#e8f2ff}main{max-width:880px;margin:auto;padding:28px 18px 60px}
 h1{font-size:42px;line-height:1.05}h1 span{color:#38d6ff}.card{background:#0b1530;border:1px solid #1d3a6e;border-radius:18px;padding:20px;margin:16px 0}
 a.btn,button{display:inline-block;background:#0aa7ff;color:#fff;border:0;border-radius:12px;padding:14px 20px;font-weight:700;text-decoration:none;cursor:pointer;margin:6px 6px 6px 0}
@@ -13,7 +21,8 @@ a.ghost{background:transparent;border:1px solid #38d6ff;color:#38d6ff}.price{fon
 <!-- PAYMENT_LINK: replace href below with Stripe Payment Link once created -->
 <a class="btn" id="buy" href="#" onclick="alert('Checkout is being connected. Grab the free sample below and try the free demo — no email needed.');return false">Buy the pack — $19</a>
 <a class="btn ghost" href="https://gazmog33.github.io/boombox-time-machine-web/?utm_source=dsp-pack&utm_medium=landing&utm_campaign=launch">▶ Free interactive demo</a>
-<a class="btn ghost" href="free-sample/01-point-echo.json" download>Free sample preset</a></div>
+<a class="btn ghost" href="free-sample/01-point-echo.json" download>Free sample preset</a>
+<p class="small">Checkout is being connected — no payment is being taken yet. Want a heads-up the moment it opens? <a href="https://github.com/gazmog33/boombox-spatial-dsp-pack/issues/new?title=Notify%20me%20when%20checkout%20opens&amp;body=Please%20reply%20here%20when%20the%20%2419%20pack%20can%20be%20bought." style="color:#38d6ff">Open a notify-me issue on GitHub</a> (free account, no email list).</p></div>
 <div class="card"><h2>Hear the idea in 10 seconds</h2><p class="small">Synth chord generated in your browser (not a recording). Toggle the AZ8440-style widening + cross-delay.</p>
 <button onclick="playDemo(false)">Dry</button><button onclick="playDemo(true)">AZ8440 Spatial</button>
 <p class="small">Or hear an 8-second original synth loop, dry vs Point Echo-style processing (modelled, generated for this page — headphones recommended):</p>
@@ -28,6 +37,23 @@ a.ghost{background:transparent;border:1px solid #38d6ff;color:#38d6ff}.price{fon
 <li>Install guide + licence for use in your own commercial releases</li></ul></div>
 <div class="card"><h2>Straight talk</h2><p>Presets labelled “exact supplied settings” reproduce values from the creator's own .eel files. The rest are original <b>modelled</b> presets inspired by documented controls — not claimed as 1:1 hardware measurements. IRs are synthetic, not captured from physical rooms. Not affiliated with Philips or Magnavox.</p>
 <p class="small">Try before you buy: the full Boombox Time Machine demo is free, and the sample preset above is free. If the sound isn't for you, don't buy it.</p></div>
+<div class="card"><h2>Which format do I use?</h2><ul>
+<li><b>REAPER:</b> load the JSFX effect on a track — width, cross-delay, tone tilt and wet/dry are live sliders.</li>
+<li><b>JamesDSP (Android):</b> import the .eel Liveprog script for the preset you want.</li>
+<li><b>Windows system-wide:</b> use the Equalizer APO config for that preset.</li>
+<li><b>Any DAW:</b> load an impulse response in your convolution reverb, or rebuild a preset from its JSON values.</li></ul>
+<p class="small">Headphones show the widening best. Check mono compatibility on your own material before a release — wide cross-delay can thin out when summed.</p></div>
+<div class="card"><h2>Questions</h2>
+<p><b>Is this a plugin?</b> No — it is presets, scripts, configs and impulse responses for tools you may already have, so there is nothing extra to install or authorise.</p>
+<p><b>Can I use it in music I release?</b> Yes, the licence covers use in your own commercial releases. Reselling or redistributing the presets themselves is not allowed.</p>
+<p><b>Is it measured from real hardware?</b> Only where labelled “exact supplied settings”. Everything else is modelled and labelled as such — no 1:1 claims.</p>
+<p><b>What if I am not sure?</b> Take the free sample pack and play with the free demo first. That is exactly what they are for.</p></div>
+<div class="card"><div class="price">$19</div><p>Twelve presets, four formats, six impulse responses, one download.</p>
+<a class="btn" href="#" onclick="alert('Checkout is being connected. Grab the free sample above and try the free demo — no email needed.');return false">Buy the pack — $19</a>
+<a class="btn ghost" href="Boombox-Spatial-DSP-Free-Sample.zip" download>Free sample pack (ZIP)</a>
+<p class="small">Know a producer who would like this?
+<a href="https://twitter.com/intent/tweet?text=Vintage%20boombox%20spatial%20presets%20for%20REAPER%2FJamesDSP%20%2B%20free%20sample&amp;url=https%3A%2F%2Fgazmog33.github.io%2Fboombox-spatial-dsp-pack%2F%3Futm_source%3Dshare%26utm_medium%3Dx%26utm_campaign%3Dlaunch24" style="color:#38d6ff">Share on X</a> ·
+<a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgazmog33.github.io%2Fboombox-spatial-dsp-pack%2F%3Futm_source%3Dshare%26utm_medium%3Dreddit%26utm_campaign%3Dlaunch24&amp;title=Boombox%20Spatial%20DSP%20Pack%20%28free%20sample%20%2B%20demo%29" style="color:#38d6ff">Share on Reddit</a></p></div>
 <script>
 let ctx;function playDemo(spatial){ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();const t=ctx.currentTime;
 const master=ctx.createGain();master.gain.value=.5;master.connect(ctx.destination);
