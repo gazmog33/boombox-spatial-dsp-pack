@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boombox Spatial DSP Pack — 12 vintage spatial presets for REAPER, JamesDSP & IR</title>
+<meta name="description" content="12 boombox-inspired spatial DSP presets: Point Echo, AZ8440 JamesDSP, FR911 +2.5, Ambiophonics, UpStereo. JSON, .eel, REAPER JSFX, Equalizer APO, 6 synthetic IRs. Free sample + free interactive demo.">
+<style>body{margin:0;font-family:system-ui;background:#050914;color:#e8f2ff}main{max-width:880px;margin:auto;padding:28px 18px 60px}
+h1{font-size:42px;line-height:1.05}h1 span{color:#38d6ff}.card{background:#0b1530;border:1px solid #1d3a6e;border-radius:18px;padding:20px;margin:16px 0}
+a.btn,button{display:inline-block;background:#0aa7ff;color:#fff;border:0;border-radius:12px;padding:14px 20px;font-weight:700;text-decoration:none;cursor:pointer;margin:6px 6px 6px 0}
+a.ghost{background:transparent;border:1px solid #38d6ff;color:#38d6ff}.price{font-size:34px;font-weight:800}li{margin:8px 0}.small{color:#9db8d8;font-size:14px}</style></head>
+<body><main>
+<p class="small">FROM THE MAKER OF BOOMBOX TIME MACHINE — 66 MANUAL-BACKED VINTAGE SETS, FREE IN YOUR BROWSER</p>
+<h1>Vintage boombox <span>spatial sound</span>, as presets you can actually use.</h1>
+<p>Point Echo. AZ8440 JamesDSP widening + cross-delay. FR911 bass/treble +2.5. Ambiophonics. UpStereo. Twelve presets, four formats, no plugin install required for the free demo.</p>
+<div class="card"><div class="price">$19</div><p>One-time. Instant digital download after checkout.</p>
+<!-- PAYMENT_LINK: replace href below with Stripe Payment Link once created -->
+<a class="btn" id="buy" href="#" onclick="alert('Checkout is being connected. Grab the free sample below and try the free demo — no email needed.');return false">Buy the pack — $19</a>
+<a class="btn ghost" href="https://gazmog33.github.io/boombox-time-machine-web/?utm_source=dsp-pack&utm_medium=landing&utm_campaign=launch">▶ Free interactive demo</a>
+<a class="btn ghost" href="free-sample/01-point-echo.json" download>Free sample preset</a></div>
+<div class="card"><h2>Hear the idea in 10 seconds</h2><p class="small">Synth chord generated in your browser (not a recording). Toggle the AZ8440-style widening + cross-delay.</p>
+<button onclick="playDemo(false)">Dry</button><button onclick="playDemo(true)">AZ8440 Spatial</button>
+<p class="small">Or hear an 8-second original synth loop, dry vs Point Echo-style processing (modelled, generated for this page — headphones recommended):</p>
+<p>Dry<br><audio controls preload="none" src="demo-dry.wav" style="width:100%"></audio></p>
+<p>Point Echo<br><audio controls preload="none" src="demo-point-echo.wav" style="width:100%"></audio></p>
+<p><a class="btn ghost" href="Boombox-Spatial-DSP-Free-Sample.zip" download>Download free sample pack (ZIP)</a></p></div>
+<div class="card"><h2>What's inside</h2><ul>
+<li><b>12 presets</b> — Point Echo, Point Echo Optimized, Enhanced Audio, Full Audio Settings, Ambiophonics Enhanced, UpStereo, AdvancedDSP AZ8440 JamesDSP, FR911 +2.5, AZ8340 DBB+Spatial, Calle Viewpoint Wide, Small Bluetooth Speaker Tune, Mono Club Punch</li>
+<li><b>REAPER JSFX</b> effect — width, cross-delay depth/time, tone tilt, wet/dry sliders</li>
+<li><b>12 JamesDSP .eel</b> Liveprog scripts</li><li><b>12 preset JSON</b> + <b>12 Equalizer APO</b> configs</li>
+<li><b>6 synthetic stereo impulse responses</b> (48 kHz WAV) for any convolution reverb</li>
+<li>Install guide + licence for use in your own commercial releases</li></ul></div>
+<div class="card"><h2>Straight talk</h2><p>Presets labelled “exact supplied settings” reproduce values from the creator's own .eel files. The rest are original <b>modelled</b> presets inspired by documented controls — not claimed as 1:1 hardware measurements. IRs are synthetic, not captured from physical rooms. Not affiliated with Philips or Magnavox.</p>
+<p class="small">Try before you buy: the full Boombox Time Machine demo is free, and the sample preset above is free. If the sound isn't for you, don't buy it.</p></div>
+<script>
+let ctx;function playDemo(spatial){ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();const t=ctx.currentTime;
+const master=ctx.createGain();master.gain.value=.5;master.connect(ctx.destination);
+[110,164.81,220,261.63,329.63].forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type=i?'triangle':'sawtooth';o.frequency.value=f;
+g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.12,t+.05);g.gain.exponentialRampToValueAtTime(.001,t+2.4);
+const p=ctx.createStereoPanner();p.pan.value=spatial?(i-2)/2.5:0;o.connect(g);g.connect(p);p.connect(master);
+if(spatial){const d=ctx.createDelay();d.delayTime.value=.042;const fb=ctx.createGain();fb.gain.value=.35;const wet=ctx.createGain();wet.gain.value=.4;
+const p2=ctx.createStereoPanner();p2.pan.value=-(i-2)/2.5;g.connect(d);d.connect(fb);fb.connect(d);d.connect(wet);wet.connect(p2);p2.connect(master);}
+o.start(t);o.stop(t+2.5);});}
+</script></main></body></html>
